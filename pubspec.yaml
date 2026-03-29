@@ -1,0 +1,96 @@
+name: sadeepa_portfolio
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+
+environment:
+  sdk: ^3.8.1
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^7.1.0
+  url_launcher: ^6.3.2
+  flutter_animate: ^4.5.2
+  visibility_detector: ^0.4.0+2
+  material_design_icons_flutter: ^7.0.7296
+  flutter_3d_controller: ^2.3.0
+  syncfusion_flutter_pdfviewer: ^33.1.44
+  flutter_pdfview: ^1.4.4
+  path_provider: ^2.1.5
+  permission_handler: ^12.0.1
+  open_filex: ^4.7.0
+  font_awesome_flutter: ^11.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+
+flutter:
+
+  uses-material-design: true
+  assets:
+     - assests/image/profile.png
+     - assests/image/profilenew.jpeg
+     - assests/image/whatsapp.png
+     - assests/image/instagram.png
+     - assests/image/adobe-illustrator.png
+     - assests/image/adobe-illustrator (1).png
+     - assests/image/adobe-photoshop.png
+     - assests/image/adobe-photoshop (1).png
+     - assests/image/figma.png
+     - assests/image/figma (1).png
+     - assests/image/instagram.png
+     - assests/image/linkedin.png
+     - assests/image/behance.png
+
+     - assests/logos/9edge.png
+     - assests/logos/apperal.png
+     - assests/logos/codigo.png
+     - assests/logos/dk ph.png
+     - assests/logos/fhase.png
+     - assests/logos/textap.png
+     - assests/UI/birdTrace.png
+     - assests/UI/employeeMS.png
+     - assests/logos/Sdesign.jpg
+     - assests/documents/Sadeepa Dilshan_CV.pdf
+     - assests/image/uidesign.png
+     - assests/image/tutecover.png
+
+
+  #   - images/a_dot_ham.jpeg
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
